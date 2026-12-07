@@ -12,5 +12,5 @@ Since this extension isn't on the chrome web store, you'll need to load it manua
 
 4- Click Load unpacked, then select the extracted folder (the one containing `manifest.json`)
 
-# Notes
-Extension hasn't been tested in different pages like claude code for example. Will add a popup to allow customization of the line spacing, and probably other stuff too
+# Usage
+Click the extension's toolbar icon to open the popup. Use the slider to set the line spacing (1.0 to 3.0), toggle the extension on or off, or reset to the default of 2.0. Changes apply instantly to open claude.ai tabs and are synced with your browser profile.

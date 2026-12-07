@@ -1,0 +1,6 @@
+body { width: 260px; margin: 0; padding: 14px; font: 14px system-ui, sans-serif; }
+h1 { font-size: 15px; margin: 0 0 12px; }
+.row { display: flex; align-items: center; gap: 10px; margin-bottom: 12px; }
+#slider { flex: 1; }
+#value { width: 28px; text-align: right; font-variant-numeric: tabular-nums; }
+button { width: 100%; padding: 6px; cursor: pointer; }
