@@ -1,3 +1,16 @@
-p.font-claude-response-body.break-words.whitespace-normal {
-  line-height: 2 !important;
+:root {
+  --cls-line-height: 2;
+}
+
+/* Assistant response text. Several selectors so a class rename on the site doesn't break it. */
+:is(
+  [data-is-streaming],
+  [class*="font-claude-response"],
+  [class*="font-claude-message"],
+  .standard-markdown,
+  .progressive-markdown
+) :is(p, li, blockquote, h1, h2, h3, h4, h5, h6),
+p[class*="font-claude-response"],
+p[class*="font-claude-message"] {
+  line-height: var(--cls-line-height) !important;
 }
